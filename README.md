@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:7F00FF&height=220&section=header&text=Thakur%20Som%20Singh&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20|%20AI%20Enthusiast%20|%20Open%20Source%20Learner&descAlignY=55"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:7F00FF&height=220&section=header&text=%20Som%20Singh&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20|%20AI%20Enthusiast%20|%20Open%20Source%20Learner&descAlignY=55"/>
 </p>
 
 <h1 align="center">Hi 👋 I'm  Som Singh</h1>
@@ -64,7 +64,7 @@
 # 🎨 Frontend
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs,redux" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react,nextjs" />
 </p>
 
 ---
@@ -72,7 +72,7 @@
 # ⚙️ Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,django,flask" />
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 ---
@@ -88,7 +88,7 @@
 # ☁️ Cloud & DevOps
 
 <p>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,github,linux,bash" />
+<img src="https://skillicons.dev/icons?i=aws,git,github,linux,bash" />
 </p>
 
 ---
@@ -96,7 +96,7 @@
 # 🛠️ Tools
 
 <p>
-<img src="https://skillicons.dev/icons?i=vscode,figma,postman,vercel,netlify,npm,yarn" />
+<img src="https://skillicons.dev/icons?i=vscode,postman,vercel,netlify,npm" />
 </p>
 
 ---
@@ -104,7 +104,7 @@
 # 🤖 AI / Data Science
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv" />
+<img src="https://skillicons.dev/icons?i=python" />
 </p>
 
 ---
@@ -133,10 +133,7 @@ AI-powered Agriculture Platform
 ### 🤖 AI Projects
 
 - AI Chatbot
-- Image Processing
-- Machine Learning
 - Automation
-- Computer Vision
 
 ---
 
@@ -155,9 +152,9 @@ AI-powered Agriculture Platform
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Somsingh09&show_icons=true&theme=tokyonight"/>
 
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight"/>
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=Somsingh09&theme=tokyonight"/>
 
 </p>
 
@@ -167,7 +164,7 @@ AI-powered Agriculture Platform
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Somsingh09&layout=compact&theme=tokyonight"/>
 
 </p>
 
@@ -177,7 +174,7 @@ AI-powered Agriculture Platform
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=radical&no-frame=true&row=2&column=4"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Somsingh09&theme=radical&no-frame=true&row=2&column=4"/>
 
 </p>
 
@@ -187,7 +184,7 @@ AI-powered Agriculture Platform
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Somsingh09&theme=tokyo-night"/>
 
 </p>
 
@@ -197,7 +194,7 @@ AI-powered Agriculture Platform
 
 <p align="center">
 
-<img src="https://github.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/blob/output/github-contribution-grid-snake.svg"/>
+<img src="https://github.com/Somsingh09/Somsingh09/blob/output/github-contribution-grid-snake.svg"/>
 
 </p>
 
